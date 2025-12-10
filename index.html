@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio de Mc Romenskov DESTIN - Développeur Backend Java/Spring Boot">
+    <meta name="author" content="Mc Romenskov DESTIN">
+    <title>Mc Romenskov DESTIN | Développeur Backend</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Cursor Effect -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+    
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-bracket">{</span>
+                <span class="logo-text">MR</span>
+                <span class="logo-bracket">}</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#about" class="nav-link">À propos</a></li>
+                <li><a href="#skills" class="nav-link">Compétences</a></li>
+                <li><a href="#projects" class="nav-link">Projets</a></li>
+                <li><a href="#experience" class="nav-link">Expérience</a></li>
+                <li><a href="#contact" class="nav-link nav-link-cta">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul class="mobile-nav-links">
+            <li><a href="#about" class="mobile-nav-link">À propos</a></li>
+            <li><a href="#skills" class="mobile-nav-link">Compétences</a></li>
+            <li><a href="#projects" class="mobile-nav-link">Projets</a></li>
+            <li><a href="#experience" class="mobile-nav-link">Expérience</a></li>
+            <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <div class="hero-grid"></div>
+            <div class="hero-gradient"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                <span>Disponible pour de nouvelles opportunités</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="title-line">Mc Romenskov</span>
+                <span class="title-line title-accent">DESTIN</span>
+            </h1>
+            <p class="hero-subtitle">
+                <span class="code-tag">&lt;</span>Développeur Backend<span class="code-tag">/&gt;</span>
+            </p>
+            <p class="hero-description">
+                Je conçois des architectures backend <strong>robustes</strong>, <strong>scalables</strong> et <strong>sécurisées</strong>. 
+                Passionné par Java et Spring Boot, je transforme les besoins métier en solutions techniques élégantes.
+            </p>
+            <div class="hero-cta">
+                <a href="#projects" class="btn btn-primary">
+                    <span>Découvrir mes projets</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </a>
+                <a href="#contact" class="btn btn-secondary">
+                    <span>Me contacter</span>
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number" data-count="3">0</span>
+                    <span class="stat-label">Projets réalisés</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-count="2">0</span>
+                    <span class="stat-label">Années de pratique</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number">BTS</span>
+                    <span class="stat-label">SIO en cours</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">01</span>
+                <h2 class="section-title">À propos</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3 class="about-headline">
+                        Un développeur en <span class="highlight">pleine ascension</span>, 
+                        animé par la rigueur et l'ambition.
+                    </h3>
+                    <div class="about-paragraphs">
+                        <p>
+                            À 21 ans, basé à <strong>Valenton (94)</strong>, je poursuis ma formation en 
+                            <strong>BTS SIO</strong> avec une spécialisation backend qui correspond 
+                            parfaitement à ma vision du développement : construire des fondations solides, 
+                            invisibles mais essentielles.
+                        </p>
+                        <p>
+                            Mon parcours m'a appris que la maîtrise technique se construit dans la patience 
+                            et la persévérance. Chaque ligne de code que j'écris reflète cette philosophie : 
+                            <strong>propre, structurée, pensée pour durer</strong>.
+                        </p>
+                        <p>
+                            Au-delà du code, je cultive un équilibre essentiel entre concentration et créativité. 
+                            La <strong>musique</strong> — guitare et piano — m'apporte cette sensibilité qui 
+                            enrichit ma façon de penser les architectures logicielles. Le <strong>sport</strong> 
+                            entretient ma discipline et ma capacité à repousser mes limites.
+                        </p>
+                        <p>
+                            Mon objectif est clair : devenir un <strong>expert backend</strong>, capable de 
+                            concevoir des systèmes complexes avec élégance et efficacité.
+                        </p>
+                    </div>
+                    <div class="about-details">
+                        <div class="detail-item">
+                            <span class="detail-icon">📍</span>
+                            <span>Valenton, 94460</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-icon">🎓</span>
+                            <span>BTS SIO - Option SLAM</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-icon">🎸</span>
+                            <span>Musicien autodidacte</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="code-window">
+                        <div class="code-header">
+                            <div class="code-dots">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+                            <span class="code-filename">romenskov.java</span>
+                        </div>
+                        <div class="code-content">
+                            <pre><code><span class="code-keyword">public class</span> <span class="code-class">Romenskov</span> {
+
+    <span class="code-keyword">private final</span> String mindset = <span class="code-string">"Growth"</span>;
+    <span class="code-keyword">private final</span> String passion = <span class="code-string">"Backend"</span>;
+    <span class="code-keyword">private</span> <span class="code-type">int</span> determination = <span class="code-number">100</span>;
+
+    <span class="code-keyword">public</span> <span class="code-type">String</span> <span class="code-method">buildFuture</span>() {
+        <span class="code-keyword">while</span> (determination > <span class="code-number">0</span>) {
+            learn();
+            create();
+            improve();
+        }
+        <span class="code-keyword">return</span> <span class="code-string">"Expert Backend"</span>;
+    }
+}</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">02</span>
+                <h2 class="section-title">Compétences</h2>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="skills-grid">
+                <!-- Technical Skills -->
+                <div class="skills-category">
+                    <div class="category-header">
+                        <div class="category-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="16 18 22 12 16 6"></polyline>
+                                <polyline points="8 6 2 12 8 18"></polyline>
+                            </svg>
+                        </div>
+                        <h3 class="category-title">Backend</h3>
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-item" data-level="90">
+                            <div class="skill-info">
+                                <span class="skill-name">Java</span>
+                                <span class="skill-level">Avancé</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="--progress: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-level="85">
+                            <div class="skill-info">
+                                <span class="skill-name">Spring Boot</span>
+                                <span class="skill-level">Avancé</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="--progress: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-level="80">
+                            <div class="skill-info">
+                                <span class="skill-name">API REST</span>
+                                <span class="skill-level">Avancé</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="--progress: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-level="75">
+                            <div class="skill-info">
+                                <span class="skill-name">SQL / Base de données</span>
+                                <span class="skill-level">Intermédiaire</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="--progress: 75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Frontend Skills -->
+                <div class="skills-category">
+                    <div class="category-header">
+                        <div class="category-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                <line x1="3" y1="9" x2="21" y2="9"></line>
+                                <line x1="9" y1="21" x2="9" y2="9"></line>
+                            </svg>
+                        </div>
+                        <h3 class="category-title">Frontend</h3>
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-item" data-level="70">
+                            <div class="skill-info">
+                                <span class="skill-name">HTML5</span>
+                                <span class="skill-level">Intermédiaire</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="--progress: 70%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-level="65">
+                            <div class="skill-info">
+                                <span class="skill-name">CSS3</span>
+                                <span class="skill-level">Intermédiaire</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="--progress: 65%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-level="60">
+                            <div class="skill-info">
+                                <span class="skill-name">JavaScript</span>
+                                <span class="skill-level">Intermédiaire</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="--progress: 60%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Languages -->
+                <div class="skills-category">
+                    <div class="category-header">
+                        <div class="category-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <line x1="2" y1="12" x2="22" y2="12"></line>
+                                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="category-title">Langues</h3>
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-item" data-level="100">
+                            <div class="skill-info">
+                                <span class="skill-name">Français</span>
+                                <span class="skill-level">Natif</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="--progress: 100%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-level="70">
+                            <div class="skill-info">
+                                <span class="skill-name">Anglais</span>
+                                <span class="skill-level">Professionnel</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="--progress: 70%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-level="40">
+                            <div class="skill-info">
+                                <span class="skill-name">Espagnol</span>
+                                <span class="skill-level">Scolaire</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="--progress: 40%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Soft Skills -->
+                <div class="skills-category skills-category-full">
+                    <div class="category-header">
+                        <div class="category-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="9" cy="7" r="4"></circle>
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                            </svg>
+                        </div>
+                        <h3 class="category-title">Soft Skills</h3>
+                    </div>
+                    <div class="soft-skills-grid">
+                        <div class="soft-skill">
+                            <div class="soft-skill-icon">⏳</div>
+                            <h4>Patience</h4>
+                            <p>Le debugging et l'optimisation demandent du temps. Je prends celui qu'il faut pour trouver la meilleure solution.</p>
+                        </div>
+                        <div class="soft-skill">
+                            <div class="soft-skill-icon">🔄</div>
+                            <h4>Adaptabilité</h4>
+                            <p>Chaque projet est différent. Je m'adapte rapidement aux nouvelles technologies et aux contextes variés.</p>
+                        </div>
+                        <div class="soft-skill">
+                            <div class="soft-skill-icon">🎯</div>
+                            <h4>Rigueur</h4>
+                            <p>Code propre, architecture pensée, documentation claire. La qualité n'est pas négociable.</p>
+                        </div>
+                        <div class="soft-skill">
+                            <div class="soft-skill-icon">🤝</div>
+                            <h4>Fiabilité</h4>
+                            <p>Quand je m'engage sur un projet, je le mène à terme. Ma parole est un contrat.</p>
+                        </div>
+                        <div class="soft-skill">
+                            <div class="soft-skill-icon">👥</div>
+                            <h4>Esprit d'équipe</h4>
+                            <p>Le développement est un sport collectif. Je communique, j'écoute et je contribue.</p>
+                        </div>
+                        <div class="soft-skill">
+                            <div class="soft-skill-icon">🚀</div>
+                            <h4>Autonomie</h4>
+                            <p>Capable de prendre des initiatives et de résoudre des problèmes sans supervision constante.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">03</span>
+                <h2 class="section-title">Projets</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <!-- Featured Project -->
+            <div class="project-featured">
+                <div class="project-featured-badge">
+                    <span>⭐ Projet Principal</span>
+                </div>
+                <div class="project-featured-content">
+                    <div class="project-featured-info">
+                        <h3 class="project-title">EventConnect API</h3>
+                        <p class="project-tagline">Plateforme de mise en relation entre organisateurs d'événements et participants</p>
+                        
+                        <div class="project-description">
+                            <h4>Contexte</h4>
+                            <p>
+                                Face au besoin croissant de digitalisation des événements, j'ai conçu une API REST 
+                                complète permettant de connecter efficacement organisateurs et participants. 
+                                Ce projet représente ma vision d'une architecture backend professionnelle : 
+                                <strong>modulaire, sécurisée et prête pour la production</strong>.
+                            </p>
+
+                            <h4>Objectifs techniques</h4>
+                            <ul>
+                                <li>Concevoir une architecture backend scalable et maintenable</li>
+                                <li>Implémenter une gestion complète des utilisateurs avec rôles distincts</li>
+                                <li>Créer un système CRUD robuste pour la gestion d'événements</li>
+                                <li>Assurer la sécurité des données et des accès</li>
+                                <li>Produire une API documentée et prête pour l'intégration frontend</li>
+                            </ul>
+
+                            <h4>Architecture</h4>
+                            <p>
+                                L'application suit une <strong>architecture en couches</strong> (Controller → Service → Repository) 
+                                respectant les principes SOLID. Chaque composant a une responsabilité unique et claire, 
+                                facilitant les tests et l'évolution du code.
+                            </p>
+                        </div>
+
+                        <div class="project-tech-stack">
+                            <span class="tech-tag">Java 17</span>
+                            <span class="tech-tag">Spring Boot 3</span>
+                            <span class="tech-tag">Spring Security</span>
+                            <span class="tech-tag">Spring Data JPA</span>
+                            <span class="tech-tag">MySQL</span>
+                            <span class="tech-tag">Maven</span>
+                            <span class="tech-tag">REST API</span>
+                            <span class="tech-tag">Lombok</span>
+                        </div>
+
+                        <div class="project-actions">
+                            <a href="#" class="btn btn-primary">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                                </svg>
+                                <span>Voir sur GitHub</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="project-featured-visual">
+                        <div class="api-showcase">
+                            <div class="api-window">
+                                <div class="api-header">
+                                    <span class="api-method get">GET</span>
+                                    <span class="api-endpoint">/api/events</span>
+                                </div>
+                                <div class="api-response">
+                                    <pre><code>{
+  <span class="json-key">"status"</span>: <span class="json-number">200</span>,
+  <span class="json-key">"data"</span>: [
+    {
+      <span class="json-key">"id"</span>: <span class="json-number">1</span>,
+      <span class="json-key">"title"</span>: <span class="json-string">"Tech Meetup Paris"</span>,
+      <span class="json-key">"organizer"</span>: <span class="json-string">"John Doe"</span>,
+      <span class="json-key">"date"</span>: <span class="json-string">"2024-03-15"</span>,
+      <span class="json-key">"capacity"</span>: <span class="json-number">50</span>,
+      <span class="json-key">"registered"</span>: <span class="json-number">32</span>
+    }
+  ]
+}</code></pre>
+                                </div>
+                            </div>
+
+                            <div class="api-endpoints">
+                                <h5>Endpoints principaux</h5>
+                                <div class="endpoint">
+                                    <span class="api-method post">POST</span>
+                                    <code>/api/auth/register</code>
+                                </div>
+                                <div class="endpoint">
+                                    <span class="api-method post">POST</span>
+                                    <code>/api/auth/login</code>
+                                </div>
+                                <div class="endpoint">
+                                    <span class="api-method get">GET</span>
+                                    <code>/api/events</code>
+                                </div>
+                                <div class="endpoint">
+                                    <span class="api-method post">POST</span>
+                                    <code>/api/events</code>
+                                </div>
+                                <div class="endpoint">
+                                    <span class="api-method put">PUT</span>
+                                    <code>/api/events/{id}</code>
+                                </div>
+                                <div class="endpoint">
+                                    <span class="api-method post">POST</span>
+                                    <code>/api/events/{id}/register</code>
+                                </div>
+                                <div class="endpoint">
+                                    <span class="api-method delete">DEL</span>
+                                    <code>/api/events/{id}</code>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project Features -->
+                <div class="project-features">
+                    <div class="feature">
+                        <div class="feature-icon">🔐</div>
+                        <h4>Sécurité</h4>
+                        <p>Authentification JWT, gestion des rôles (Admin, Organisateur, Participant), validation des données entrantes.</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">📊</div>
+                        <h4>Gestion des données</h4>
+                        <p>CRUD complet, gestion des disponibilités, système d'inscription aux événements avec contrôle de capacité.</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">🏗️</div>
+                        <h4>Architecture</h4>
+                        <p>Clean Architecture, séparation des responsabilités, DTOs pour le transfert de données, gestion centralisée des erreurs.</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">📝</div>
+                        <h4>Documentation</h4>
+                        <p>API documentée, endpoints clairs et cohérents, réponses standardisées, prêt pour intégration frontend.</p>
+                    </div>
+                </div>
+
+                <!-- What it proves -->
+                <div class="project-proof">
+                    <h4>Ce que ce projet démontre</h4>
+                    <div class="proof-grid">
+                        <div class="proof-item">
+                            <span class="proof-check">✓</span>
+                            <span>Maîtrise de Spring Boot et de l'écosystème Java</span>
+                        </div>
+                        <div class="proof-item">
+                            <span class="proof-check">✓</span>
+                            <span>Capacité à concevoir une architecture backend complète</span>
+                        </div>
+                        <div class="proof-item">
+                            <span class="proof-check">✓</span>
+                            <span>Compréhension des enjeux de sécurité applicative</span>
+                        </div>
+                        <div class="proof-item">
+                            <span class="proof-check">✓</span>
+                            <span>Aptitude à produire du code maintenable et documenté</span>
+                        </div>
+                        <div class="proof-item">
+                            <span class="proof-check">✓</span>
+                            <span>Vision produit : solution pensée pour un usage réel</span>
+                        </div>
+                        <div class="proof-item">
+                            <span class="proof-check">✓</span>
+                            <span>Autonomie dans la gestion d'un projet de A à Z</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience" id="experience">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">04</span>
+                <h2 class="section-title">Parcours</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="timeline">
+                <!-- Formation -->
+                <div class="timeline-section">
+                    <h3 class="timeline-section-title">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                            <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                        </svg>
+                        Formation
+                    </h3>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <h4>BTS SIO - Option SLAM</h4>
+                                <span class="timeline-date">2023 - 2025</span>
+                            </div>
+                            <p class="timeline-place">Services Informatiques aux Organisations</p>
+                            <p class="timeline-description">
+                                Spécialisation en Solutions Logicielles et Applications Métiers. 
+                                Formation intensive au développement backend, gestion de bases de données, 
+                                et conception d'architectures logicielles.
+                            </p>
+                            <div class="timeline-tags">
+                                <span>Java</span>
+                                <span>Spring Boot</span>
+                                <span>SQL</span>
+                                <span>UML</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <h4>Baccalauréat</h4>
+                                <span class="timeline-date">2022</span>
+                            </div>
+                            <p class="timeline-description">
+                                Obtention du baccalauréat, première étape vers ma spécialisation 
+                                dans le domaine informatique.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experience Pro -->
+                <div class="timeline-section">
+                    <h3 class="timeline-section-title">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                            <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                        </svg>
+                        Expériences professionnelles
+                    </h3>
+
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <h4>Stage Développeur</h4>
+                                <span class="timeline-date">2024</span>
+                            </div>
+                            <p class="timeline-place">En entreprise</p>
+                            <p class="timeline-description">
+                                Immersion professionnelle dans un environnement de développement. 
+                                Application concrète des compétences acquises en formation, 
+                                découverte des méthodologies agiles et du travail en équipe technique.
+                            </p>
+                            <div class="timeline-tags">
+                                <span>Développement</span>
+                                <span>Méthodologie Agile</span>
+                                <span>Travail d'équipe</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <h4>Projets personnels</h4>
+                                <span class="timeline-date">2022 - Présent</span>
+                            </div>
+                            <p class="timeline-description">
+                                Développement continu de projets personnels pour consolider mes compétences. 
+                                Autoformation sur les technologies modernes du backend, participation à des 
+                                communautés de développeurs, veille technologique active.
+                            </p>
+                            <div class="timeline-tags">
+                                <span>Spring Boot</span>
+                                <span>API REST</span>
+                                <span>Clean Code</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header section-header-center">
+                <span class="section-tag">05</span>
+                <h2 class="section-title">Contact</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-intro">
+                    <h3>Construisons quelque chose ensemble.</h3>
+                    <p>
+                        Vous avez un projet backend qui nécessite une architecture solide ? 
+                        Une opportunité de stage ou d'alternance ? 
+                        Je suis ouvert aux discussions et prêt à relever de nouveaux défis.
+                    </p>
+                </div>
+
+                <div class="contact-cards">
+                    <a href="mailto:contact@romenskov.dev" class="contact-card">
+                        <div class="contact-card-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                        </div>
+                        <div class="contact-card-content">
+                            <h4>Email</h4>
+                            <p>contact@romenskov.dev</p>
+                        </div>
+                    </a>
+
+                    <a href="https://linkedin.com/in/romenskov" target="_blank" rel="noopener" class="contact-card">
+                        <div class="contact-card-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                                <rect x="2" y="9" width="4" height="12"></rect>
+                                <circle cx="4" cy="4" r="2"></circle>
+                            </svg>
+                        </div>
+                        <div class="contact-card-content">
+                            <h4>LinkedIn</h4>
+                            <p>Connectons-nous</p>
+                        </div>
+                    </a>
+
+                    <a href="https://github.com/romenskov" target="_blank" rel="noopener" class="contact-card">
+                        <div class="contact-card-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                            </svg>
+                        </div>
+                        <div class="contact-card-content">
+                            <h4>GitHub</h4>
+                            <p>Voir mon code</p>
+                        </div>
+                    </a>
+
+                    <div class="contact-card contact-card-location">
+                        <div class="contact-card-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                        </div>
+                        <div class="contact-card-content">
+                            <h4>Localisation</h4>
+                            <p>Valenton, 94460</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-cta">
+                    <p>Disponible pour un stage ou une alternance</p>
+                    <a href="mailto:contact@romenskov.dev" class="btn btn-primary btn-large">
+                        <span>Démarrer une conversation</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-bracket">{</span>
+                    <span class="logo-text">MR</span>
+                    <span class="logo-bracket">}</span>
+                </div>
+                <p class="footer-text">
+                    Conçu et développé avec <span class="footer-heart">♥</span> par Mc Romenskov DESTIN
+                </p>
+                <p class="footer-year">© 2024 — Tous droits réservés</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
